@@ -1,0 +1,17 @@
+Sneha Iyer
+sneha.iyer@mail.com | +91 99620 45678
+
+SUMMARY
+Web developer with 2 years of experience creating websites.
+
+SKILLS
+HTML, CSS, JavaScript, React, Bootstrap, Git, MySQL
+
+EXPERIENCE
+Web Developer, BrightSoft (2023 - Present)
+- Developed company website pages using HTML, CSS and JavaScript
+- Worked on React components for the admin panel
+- Fixed bugs and helped the team during releases
+
+EDUCATION
+BCA, Christ University, 2022

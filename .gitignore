@@ -1,0 +1,7 @@
+.vscode/
+colab/
+test_resumes/
+*.zip
+.env
+uploads/
+__pycache__/

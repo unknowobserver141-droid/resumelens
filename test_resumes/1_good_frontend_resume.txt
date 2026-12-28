@@ -1,0 +1,26 @@
+Rahul Menon
+rahul.menon@mail.com | +91 98450 12345 | linkedin.com/in/rahulmenon | github.com/rahulmenon
+
+SUMMARY
+Frontend Developer with 5 years of experience building fast, accessible React and Next.js products with TypeScript.
+
+SKILLS
+HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Git, Responsive design, Accessibility, Jest, Vite, REST API
+
+EXPERIENCE
+Senior Frontend Developer, Razorpay (2023 - Present)
+- Built a checkout dashboard in React and TypeScript, improving conversion by 18% for 200k+ users
+- Migrated 40 pages to Next.js, reducing load time by 35% and lifting Lighthouse scores above 95
+- Led accessibility fixes to WCAG 2.2 AA across responsive design breakpoints, cutting audit defects by 60%
+- Introduced Tailwind CSS design tokens and Jest tests, reducing UI regressions by 40%
+
+Frontend Developer, Zoho (2020 - 2023)
+- Developed reusable React components used by 6 product teams
+- Optimized bundle size with Vite and code splitting, saving 1.2 s on first paint
+- Managed Git workflows and code reviews for a team of 8
+
+PROJECTS
+- Open-source component library built with TypeScript and Tailwind CSS (1.5k GitHub stars)
+
+EDUCATION
+B.Tech in Computer Science, Anna University, 2020
