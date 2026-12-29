@@ -1,11 +1,10 @@
 /* ResumeLens AI - frontend logic (vanilla JS).
-   Talks to: PHP API (XAMPP), Python service (Flask), and Gemini through php/gemini.php.
+   Talks to: PHP API, Python service (Flask), and Gemini through php/gemini.php.
    If the Python service or Gemini key is missing, rule-based scoring/feedback keeps the demo working. */
 
-const HOST = location.hostname || 'localhost';
 const CFG = {
-  API: `http://${HOST}/resumelens/php`,   // XAMPP: C:\xampp\htdocs\resumelens
-  PY: 'http://127.0.0.1:5000',            // python python/service.py
+  API: `${location.origin}/php`,
+  PY: 'http://127.0.0.1:5000',
 };
 
 const $ = (s, r = document) => r.querySelector(s);
