@@ -51,15 +51,25 @@ function db(): PDO {
     static $pdo = null;
     if (!$pdo) {
         try {
+            $options = [
+                PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
+                PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
+                PDO::ATTR_EMULATE_PREPARES => false,
+            ];
+
+            // TiDB Cloud requires a TLS connection.
+            if (str_contains((string)cfg('db_host'), 'tidbcloud.com')) {
+                $options[PDO::MYSQL_ATTR_SSL_CA] = '/etc/ssl/certs/ca-certificates.crt';
+                $options[PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT] = false;
+            }
+
             $pdo = new PDO(
-                'mysql:host=' . cfg('db_host') . ';dbname=' . cfg('db_name') . ';charset=utf8mb4',
+                'mysql:host=' . cfg('db_host') . ';port=' . (cfg('db_port') ?: 3306) . ';dbname=' . cfg('db_name') . ';charset=utf8mb4',
                 cfg('db_user'), cfg('db_pass'),
-                [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
-                 PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
-                 PDO::ATTR_EMULATE_PREPARES => false]
+                $options
             );
         } catch (PDOException $e) {
-            fail('Database connection failed. Start MySQL in XAMPP and import sql/resumelens.sql. (' . $e->getMessage() . ')', 500);
+            fail('Database connection failed. (' . $e->getMessage() . ')', 500);
         }
     }
     return $pdo;
